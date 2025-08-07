@@ -1,0 +1,10 @@
+CREATE TABLE employees();
+	CREATE TABLE employees(
+	eid INT NOT NULL,
+	ename  VARCHAR(32) UNIQUE,
+	esal FLOAT NOT NULL,
+	age INT check(age>=18),  
+	loc VARCHAR(32) DEFAULT 'Bangalore'
+);
+
+DESC employees;
